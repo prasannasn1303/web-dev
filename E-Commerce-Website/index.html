@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">ShopEasy</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+
+
+<div class="search-box">
+    <input type="text" id="searchInput"
+    placeholder="Search products...">
+
+    <button onclick="searchProducts()">Search</button>
+</div>
+
+<div class="cart" onclick="viewCart()">
+    🛒 Cart (<span id="cart-count">0</span>)
+</div>
+
+    </header>
+
+
+<!-- Shopping Cart Section -->
+<div id="cart-section" style="display: none;">
+    <h2>My Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+    <button onclick="closeCart()">Continue Shopping</button>
+</div>
+
+
+    <!-- Welcome Section -->
+    <section class="hero">
+        <h1>Welcome to ShopEasy!</h1>
+        <p>Discover amazing products at affordable prices.</p>
+        <a href="#products" class="shop-btn">Shop Now</a>
+    </section>
+
+    
+<!-- Categories Section -->
+<section id="categories">
+    <h2>Shop By Categories</h2>
+
+    <div class="category-container">
+
+        <div class="category" onclick="filterCategory('electronics')">
+            <span>📱</span>
+            <h3>Electronics</h3>
+            <p>Explore gadgets</p>
+        </div>
+
+        <div class="category" onclick="filterCategory('fashion')">
+            <span>👕</span>
+            <h3>Fashion</h3>
+            <p>Latest trends</p>
+        </div>
+
+        <div class="category" onclick="filterCategory('home')">
+            <span>🏠</span>
+            <h3>Home & Living</h3>
+            <p>Make home beautiful</p>
+        </div>
+
+        <div class="category" onclick="filterCategory('books')">
+            <span>📚</span>
+            <h3>Books</h3>
+            <p>Discover new stories</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card" data-category="electronics">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                alt="Headphones">
+                <h3>Headphones</h3>
+                <p>₹999</p>
+                <button onclick="addToCart('Headphones', 999)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product-card" data-category="electronics">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+                alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p>₹1,499</p>
+                <button onclick="addToCart('Smart Watch', 1499)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product-card" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+                alt="Sports Shoes">
+                <h3>Sports Shoes</h3>
+                <p>₹1,999</p>
+                <button onclick="addToCart('Sports Shoes', 1999)">
+    Add to Cart
+</button>
+            </div>
+
+            <div class="product-card" data-category="fashion">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+                alt="Travel Bag">
+                <h3>Travel Bag</h3>
+                <p>₹799</p>
+                <button onclick="addToCart('Travel Bag', 799)">
+    Add to Cart
+</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
