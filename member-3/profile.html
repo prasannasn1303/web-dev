@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | ShopEasy</title>
+    <link rel="stylesheet" href="customer.css">
+</head>
+<body class="customer-page">
+
+    <header class="site-header">
+        <a href="profile.html" class="brand">Shop<span>Easy.</span></a>
+
+        <nav class="header-nav">
+            <a href="cart.html">View Cart</a>
+            <button type="button" id="logoutButton" class="header-button">
+                Logout
+            </button>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-heading">
+            <div>
+                <span class="eyebrow">CUSTOMER DASHBOARD</span>
+                <h1>My Account</h1>
+                <p>Manage your personal details and shopping activities.</p>
+            </div>
+            <div class="dashboard-avatar">👤</div>
+        </section>
+
+        <section class="profile-card">
+            <div class="profile-card-heading">
+                <div class="card-icon">👤</div>
+                <div>
+                    <h2>Personal Information</h2>
+                    <p>Your registered account details</p>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <div class="detail-box">
+                    <span>Full Name</span>
+                    <h3 id="profileName">Loading...</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>Email Address</span>
+                    <h3 id="profileEmail">Loading...</h3>
+                </div>
+            </div>
+
+            <button type="button" id="logoutButton2" class="secondary-button">
+                Logout from Account
+            </button>
+        </section>
+
+        <section class="dashboard-heading section-heading">
+            <div>
+                <h2>My Shopping</h2>
+                <p>Continue your shopping journey.</p>
+            </div>
+        </section>
+
+        <section class="shopping-grid">
+
+            <a href="cart.html" class="shopping-card">
+                <div class="shopping-card-icon cart-icon">🛒</div>
+                <div>
+                    <h3>View Cart</h3>
+                    <p>View your selected products and proceed to checkout.</p>
+                </div>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="payment.html" class="shopping-card">
+                <div class="shopping-card-icon payment-icon">💳</div>
+                <div>
+                    <h3>Payment</h3>
+                    <p>Continue payment for your pending order.</p>
+                </div>
+                <span class="card-arrow">→</span>
+            </a>
+
+        </section>
+
+        <section class="help-card">
+            <div>
+                <h3>Enjoy shopping with ShopEasy!</h3>
+                <p>Browse products, add your favourites to the cart and place your order.</p>
+            </div>
+            <div class="help-icon">✨</div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        © 2026 ShopEasy. All rights reserved.
+    </footer>
+
+    <script src="customer.js"></script>
+</body>
+</html>

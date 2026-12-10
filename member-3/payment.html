@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | ShopEasy</title>
+    <link rel="stylesheet" href="customer.css">
+</head>
+<body class="customer-page">
+
+    <header class="site-header">
+        <a href="profile.html" class="brand">Shop<span>Easy.</span></a>
+
+        <nav class="header-nav">
+            <a href="profile.html">My Account</a>
+            <button type="button" id="logoutButton" class="header-button">
+                Logout
+            </button>
+        </nav>
+    </header>
+
+    <main class="payment-container">
+
+        <section class="payment-heading">
+            <span class="eyebrow">SECURE CHECKOUT</span>
+            <h1>Complete Your Payment</h1>
+            <p>Review your order and select a payment method.</p>
+        </section>
+
+        <section id="emptyOrder" class="empty-order" hidden>
+            <div class="empty-order-icon">🛍️</div>
+            <h2>No Pending Order</h2>
+            <p>You don't have an order waiting for payment right now.</p>
+            <a href="cart.html" class="primary-link">Go to Shopping Cart</a>
+        </section>
+
+        <section id="checkoutLayout" class="checkout-grid" hidden>
+
+            <div class="checkout-main">
+
+                <div class="checkout-card">
+                    <div class="checkout-card-heading">
+                        <div>
+                            <span class="eyebrow">YOUR PURCHASE</span>
+                            <h2>Order Summary</h2>
+                        </div>
+                        <span class="order-label" id="orderId">Order</span>
+                    </div>
+
+                    <div id="productList" class="product-list"></div>
+                </div>
+
+                <div class="checkout-card">
+                    <span class="eyebrow">PAYMENT DETAILS</span>
+                    <h2>Select Payment Method</h2>
+
+                    <form id="paymentForm">
+
+                        <div class="form-group">
+                            <label for="paymentMethod">Payment Method</label>
+                            <select id="paymentMethod" required>
+                                <option value="">Choose a payment method</option>
+                                <option value="UPI">UPI</option>
+                                <option value="Debit Card">Debit Card</option>
+                                <option value="Credit Card">Credit Card</option>
+                                <option value="Cash on Delivery">Cash on Delivery</option>
+                            </select>
+                        </div>
+
+                        <input type="hidden" id="amount">
+
+                        <p class="demo-notice">
+                            This is a project demonstration. No real payment
+                            will be collected.
+                        </p>
+
+                        <button type="submit" id="confirmButton" class="primary-button">
+                            Confirm Order and Payment
+                        </button>
+
+                        <p id="paymentResult" class="payment-result"></p>
+                    </form>
+                </div>
+
+            </div>
+
+            <aside class="checkout-card order-total-card">
+                <span class="eyebrow">BILLING DETAILS</span>
+                <h2>Price Details</h2>
+
+                <div class="total-row">
+                    <span>Subtotal</span>
+                    <strong id="subtotalAmount">₹0.00</strong>
+                </div>
+
+                <div class="total-row">
+                    <span>GST</span>
+                    <strong id="taxAmount">₹0.00</strong>
+                </div>
+
+                <div class="total-row">
+                    <span>Shipping</span>
+                    <strong id="shippingAmount">₹0.00</strong>
+                </div>
+
+                <div class="total-divider"></div>
+
+                <div class="total-row grand-total">
+                    <span>Total Amount</span>
+                    <strong id="displayTotal">₹0.00</strong>
+                </div>
+
+                <div class="secure-note">
+                    <span>🔒</span>
+                    <p>Demo checkout for the ShopEasy project.</p>
+                </div>
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        © 2026 ShopEasy. All rights reserved.
+    </footer>
+
+    <script src="customer.js"></script>
+</body>
+</html>
