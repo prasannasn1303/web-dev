@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shipping Details | ShopEasy</title>
+  <link rel="stylesheet" href="cart.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Shop<span>Easy</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart <span id="nav-cart-count" class="cart-badge">0</span></a>
+      <a href="tracking.html">Track Order</a>
+    </nav>
+  </header>
+
+  <!-- Visual Checkout Progress -->
+  <div class="stepper">
+    <div class="step completed">
+      <div class="step-circle">✓</div>
+      <span>Cart</span>
+    </div>
+    <div class="step-line"></div>
+    <div class="step active">
+      <div class="step-circle">2</div>
+      <span>Shipping</span>
+    </div>
+    <div class="step-line"></div>
+    <div class="step">
+      <div class="step-circle">3</div>
+      <span>Payment</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Shipping Information</h1>
+      <a href="cart.html" class="continue-link">← Back to Cart</a>
+    </div>
+
+    <div class="cart-grid">
+      <section class="card">
+        <form id="checkout-form" onsubmit="placeOrder(event)">
+          <div class="form-group">
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" class="form-control" placeholder="e.g., Rahul Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone" class="form-control" placeholder="e.g., +91 98765 43210" required />
+          </div>
+
+          <div class="form-group">
+            <label for="shipping-address">Complete Delivery Address</label>
+            <textarea id="shipping-address" class="form-control" rows="4" placeholder="House/Flat No., Street, Landmark, City, Pincode" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary full-width" style="margin-top: 0.5rem;">
+            Place Order &amp; Continue to Payment →
+          </button>
+        </form>
+      </section>
+
+      <aside class="card order-summary">
+        <h2>Order Review</h2>
+        <div id="checkout-items-list"></div>
+        <hr />
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal-val">₹0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Tax (5% GST)</span>
+          <span id="tax-val">₹0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="shipping-val">₹0.00</span>
+        </div>
+        <hr />
+        <div class="summary-row total">
+          <span>Amount Payable</span>
+          <span id="total-val">₹0.00</span>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="cart.js"></script>
+</body>
+</html>
